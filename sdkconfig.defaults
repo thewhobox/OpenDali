@@ -1,0 +1,39 @@
+# OpenDali firmware - default configuration
+# Applied when sdkconfig is (re)generated, e.g. after "idf.py set-target esp32h2"
+
+CONFIG_IDF_TARGET="esp32h2"
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# ---------------------------------------------------------------------------
+# Thread / OpenThread (disabled for now - uncomment to enable)
+# ---------------------------------------------------------------------------
+# IEEE 802.15.4 radio + OpenThread stack
+# CONFIG_IEEE802154_ENABLED=y
+# CONFIG_OPENTHREAD_ENABLED=y
+#
+# Device role: Full Thread Device (router capable) or Minimal Thread Device
+# CONFIG_OPENTHREAD_FTD=y
+# CONFIG_OPENTHREAD_MTD=y
+#
+# OpenThread CLI over USB-Serial-JTAG (handy for testing: "ot state", "ot dataset ...")
+# CONFIG_OPENTHREAD_CLI=y
+# CONFIG_OPENTHREAD_CONSOLE_TYPE_USB_SERIAL_JTAG=y
+#
+# Commissioning / network features
+# CONFIG_OPENTHREAD_JOINER=y
+# CONFIG_OPENTHREAD_SRP_CLIENT=y
+# CONFIG_OPENTHREAD_DNS_CLIENT=y
+#
+# lwIP settings needed by OpenThread
+# CONFIG_LWIP_IPV6_NUM_ADDRESSES=8
+# CONFIG_LWIP_MULTICAST_PING=y
+# CONFIG_LWIP_NETIF_STATUS_CALLBACK=y
+#
+# mbedTLS settings needed by OpenThread
+# CONFIG_MBEDTLS_CMAC_C=y
+# CONFIG_MBEDTLS_SSL_PROTO_DTLS=y
+# CONFIG_MBEDTLS_KEY_EXCHANGE_ECJPAKE=y
+# CONFIG_MBEDTLS_ECJPAKE_C=y
+#
+# Larger partition table recommended once Thread is enabled
+# CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y

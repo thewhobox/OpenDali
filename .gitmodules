@@ -1,0 +1,3 @@
+[submodule "lib/dali"]
+	path = lib/dali
+	url = https://github.com/OpenKNX/dali
